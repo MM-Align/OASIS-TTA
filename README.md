@@ -1,2 +1,3 @@
 # OASIS-TTA
-Multi-Modal Continual Test-Time Adaptation (M3-CTTA) designed to handle 3D brain tumor segmentation across shifting clinical domains and incomplete MRI sequences
+
+Multi-modal continual test-time adaptation for brain tumor segmentation across OOD cohorts with missing modalities [IFFUS' 2026]
